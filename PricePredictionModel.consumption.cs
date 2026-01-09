@@ -24,9 +24,7 @@ namespace Precub_Alexandra_Oana_Lab4
             [ColumnName(@"rate_code")]
             public float Rate_code { get; set; }
 
-            //[LoadColumn(2)]
-            //[ColumnName(@"passenger_count")]
-            //public float Passenger_count { get; set; }
+            
             [LoadColumn(2)]
             [ColumnName(@"passenger_count")]
             [Range(1, 6, ErrorMessage = "Numărul de pasageri trebuie să fie între 1 și 6.")]
@@ -36,9 +34,7 @@ namespace Precub_Alexandra_Oana_Lab4
             [ColumnName(@"trip_time_in_secs")]
             public float Trip_time_in_secs { get; set; }
 
-            //[LoadColumn(4)]
-            //[ColumnName(@"trip_distance")]
-            //public float Trip_distance { get; set; }
+           
             [LoadColumn(4)]
             [ColumnName(@"trip_distance")]
             [Range(0.1, 1000, ErrorMessage = "Distanța trebuie să fie pozitivă.")]
@@ -102,41 +98,6 @@ namespace Precub_Alexandra_Oana_Lab4
 
 
 
-
-        ///// <summary>
-        ///// model output class for PricePredictionModel.
-        ///// </summary>
-        //#region model output class
-        //public class ModelOutput
-        //{
-        //    [ColumnName(@"vendor_id")]
-        //    public float[] Vendor_id { get; set; }
-
-        //    [ColumnName(@"rate_code")]
-        //    public float Rate_code { get; set; }
-
-        //    [ColumnName(@"passenger_count")]
-        //    public float Passenger_count { get; set; }
-
-        //    [ColumnName(@"trip_time_in_secs")]
-        //    public float Trip_time_in_secs { get; set; }
-
-        //    [ColumnName(@"trip_distance")]
-        //    public float Trip_distance { get; set; }
-
-        //    [ColumnName(@"payment_type")]
-        //    public float[] Payment_type { get; set; }
-
-        //    [ColumnName(@"fare_amount")]
-        //    public float Fare_amount { get; set; }
-
-        //    [ColumnName(@"Features")]
-        //    public float[] Features { get; set; }
-
-        //    [ColumnName(@"Score")]
-        //    public float Score { get; set; }
-
-        //}
 
         //#endregion
 
